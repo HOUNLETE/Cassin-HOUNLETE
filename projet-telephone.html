@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Demande de téléphone — Mensanh Cassin HOUNLETE</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav class="wrap">
+    <a href="index.html" class="logo">Cassin<span>.</span>HOUNLETE</a>
+    <ul class="links" style="display:flex">
+      <li><a href="index.html#realisations">← Toutes les réalisations</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <div class="project-hero">
+    <div class="wrap">
+      <a class="back" href="index.html#realisations">← Retour aux réalisations</a>
+      <span class="tag" style="display:block;width:max-content">Projet en entreprise · Alternance chez Challancin</span>
+      <h1>Demande de téléphone — Renouvellement & Dotation</h1>
+      <p class="lead">Application web interne qui permet aux collaborateurs de demander un téléphone professionnel et de suivre leur demande jusqu'à sa validation.</p>
+      <div class="chips"><span class="chip">Google Apps Script</span><span class="chip">JavaScript</span><span class="chip">HTML / CSS</span><span class="chip">Google Sheets</span><span class="chip">Génération PDF</span><span class="chip">E-mails automatiques</span></div>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap blocks">
+      <div class="block">
+        <h3>Le besoin</h3>
+        <p>Chez Challancin, les demandes de renouvellement ou de dotation de téléphones professionnels devaient passer par plusieurs personnes : le collaborateur, son manager, la Direction puis le service informatique. L'objectif était de centraliser ces demandes dans un outil unique, avec un circuit de validation clair et un suivi pour chaque demande.</p>
+      </div>
+
+      <div class="block">
+        <h3>Le circuit de validation</h3>
+        <div class="flow">
+          <span>Collaborateur : saisie de la demande</span><i>→</i>
+          <span>Manager (N+1)</span><i>→</i>
+          <span>Direction : validation finale</span><i>→</i>
+          <span>Service IT Challancin : traitement</span>
+        </div>
+      </div>
+
+      <div class="block">
+        <h3>Ce que j'ai réalisé</h3>
+        <ul>
+          <li><strong>Formulaire « Nouvelle demande »</strong> en deux parties : informations du collaborateur (e-mail du demandeur, bénéficiaire, centre de coût, entité) et détails du matériel (motif, modèle souhaité, accessoires, date du dernier téléphone).</li>
+          <li><strong>Contrôle de saisie</strong> : champs obligatoires et listes de choix pour éviter les demandes incomplètes.</li>
+          <li><strong>Numéro de suivi (chrono)</strong> attribué automatiquement à chaque demande.</li>
+          <li><strong>E-mail d'approbation HTML</strong> envoyé automatiquement avec le récapitulatif de la demande.</li>
+          <li><strong>Autorisation au format PDF</strong> générée et jointe à l'e-mail.</li>
+          <li><strong>Onglet « Mes demandes »</strong> : tableau des demandes en cours avec leur statut actuel, et historique avec le statut final.</li>
+          <li><strong>Bouton « Besoin d'aide ? »</strong> et lien vers le portail SOS Informatique.</li>
+        </ul>
+      </div>
+
+      <div class="block">
+        <h3>Organisation du code</h3>
+        <ul>
+          <li><code>Code.gs</code> : logique côté serveur (Apps Script)</li>
+          <li><code>index.html</code> et <code>javascript.html</code> : interface du formulaire et scripts côté navigateur</li>
+          <li><code>EmailApprobation.html</code> : modèle de l'e-mail d'approbation</li>
+          <li><code>AutorisationPDF.html</code> : modèle de l'autorisation transformée en PDF</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 style="margin:16px 0 18px">Captures d'écran</h3>
+        <div class="shot"><img src="img/telephone-formulaire.png" alt="En-tête et début du formulaire de demande"></div>
+        <p class="caption">Page « Nouvelle demande » : explication du circuit de validation et début du formulaire.</p>
+        <div class="shot"><img src="img/telephone-formulaire-2.png" alt="Suite du formulaire avec les champs obligatoires"></div>
+        <p class="caption">Suite du formulaire : champs obligatoires, listes de choix et bouton d'envoi.</p>
+        <div class="shot"><img src="img/telephone-suivi.png" alt="Tableau de suivi des demandes en cours et historique"></div>
+        <p class="caption">Onglet « Mes demandes » : demandes en cours avec leur statut, et historique.</p>
+      </div>
+
+      <div class="block">
+        <h3>Compétences BTS SIO mobilisées</h3>
+        <ul>
+          <li>Gérer le patrimoine informatique : suivi de la dotation en téléphones</li>
+          <li>Répondre aux demandes d'assistance et d'évolution</li>
+          <li>Travailler en mode projet</li>
+          <li>Mettre à disposition des utilisateurs un service informatique</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">© Mensanh Cassin HOUNLETE — Portfolio BTS SIO SLAM</div></footer>
+</body>
+</html>

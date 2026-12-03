@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Les Petits Explorateurs — Mensanh Cassin HOUNLETE</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav class="wrap">
+    <a href="index.html" class="logo">Cassin<span>.</span>HOUNLETE</a>
+    <ul class="links" style="display:flex">
+      <li><a href="index.html#realisations">← Toutes les réalisations</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <div class="project-hero">
+    <div class="wrap">
+      <a class="back" href="index.html#realisations">← Retour aux réalisations</a>
+      <span class="tag" style="display:block;width:max-content">Projet de formation · BTS SIO SLAM</span>
+      <h1>Les Petits Explorateurs — application web pour une crèche</h1>
+      <p class="lead">Application web dynamique pour une crèche, développée en PHP avec une base de données MySQL et une architecture MVC.</p>
+      <div class="chips"><span class="chip">PHP</span><span class="chip">MVC</span><span class="chip">MySQL</span><span class="chip">SQL</span><span class="chip">Looping (MCD)</span><span class="chip">HTML / CSS</span><span class="chip">MAMP</span></div>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap blocks">
+      <div class="block">
+        <h3>Le projet</h3>
+        <p>Réaliser l'application web d'une crèche permettant aux animateurs et aux parents de créer un compte, de se connecter et d'accéder à leur espace.</p>
+      </div>
+
+      <div class="block">
+        <h3>Ce que j'ai réalisé</h3>
+        <ul>
+          <li><strong>Modélisation de la base de données</strong> : MCD réalisé avec Looping, puis script SQL de création de la base.</li>
+          <li><strong>Architecture MVC</strong> : séparation du code en modèles (accès aux données), vues (pages) et contrôleurs (logique).</li>
+          <li><strong>Inscription</strong> des animateurs et des parents, avec des contrôleurs dédiés.</li>
+          <li><strong>Authentification</strong> : vérification des identifiants, ouverture d'une session PHP, redirection et message d'erreur en cas d'échec.</li>
+          <li><strong>Déconnexion</strong> et pages d'accueil, avec une mise en forme CSS par page (en-tête, connexion, inscription).</li>
+        </ul>
+      </div>
+
+      <div class="block">
+        <h3>Organisation du code</h3>
+        <ul>
+          <li><code>bdd/</code> : connexion à la base et <code>script.sql</code></li>
+          <li><code>mcd/</code> : modèle conceptuel de données (fichiers Looping)</li>
+          <li><code>model/</code> : <code>UtilisateurModel.php</code></li>
+          <li><code>controller/login/</code> : <code>UtilisateurController.php</code>, <code>AnimateurController.php</code>, <code>ParentController.php</code></li>
+          <li><code>views/</code> : pages de l'application (accueil, déconnexion…)</li>
+          <li><code>css/</code> : feuilles de style</li>
+        </ul>
+      </div>
+
+      <div class="block">
+        <h3>Compétences BTS SIO mobilisées</h3>
+        <ul>
+          <li>Développer la présence en ligne de l'organisation</li>
+          <li>Travailler en mode projet</li>
+          <li>Mettre à disposition des utilisateurs un service informatique</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">© Mensanh Cassin HOUNLETE — Portfolio BTS SIO SLAM</div></footer>
+</body>
+</html>
